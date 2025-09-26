@@ -9,3 +9,7 @@ Route::get('/', function () {
 Route::get('/saludo', function () {
     return 'Hola, bienvenido a Laravel!';
 });
+
+Route::get('/docs/{version}', function ($ver) {
+    return "Hola, $ver!";
+});
